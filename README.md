@@ -173,11 +173,11 @@ I enjoy working across the complete software development lifecycle — from fron
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ankit9569)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit9569/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ankit-kumar-08640a253/)
 
 📧 **Email:** [krankit1304@gmail.com](mailto:krankit1304@gmail.com)
 
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/feed/)
+💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ankit-kumar-08640a253/)
 
 🌐 **GitHub:** [Explore my repositories](https://github.com/ankit9569)
 
